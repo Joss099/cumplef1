@@ -83,7 +83,6 @@
     }
     .ctrl-btn{
       flex:1; display:flex; align-items:center; justify-content:center;
-      font-size:clamp(28px,10vw,42px); color:rgba(255,255,255,0.25);
       pointer-events:all; cursor:pointer; user-select:none;
       border-top:1px solid rgba(255,255,255,0.08);
       background:rgba(255,255,255,0.04);
@@ -194,8 +193,16 @@
 
   <!-- Controles mobile (visibles solo durante la carrera) -->
   <div id="ctrl" class="hidden">
-    <div class="ctrl-btn" id="ctrl-left">&#9664;</div>
-    <div class="ctrl-btn" id="ctrl-right">&#9654;</div>
+    <div class="ctrl-btn" id="ctrl-left">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="26,4 10,18 26,32" fill="white" opacity="0.55"/>
+      </svg>
+    </div>
+    <div class="ctrl-btn" id="ctrl-right">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="10,4 26,18 10,32" fill="white" opacity="0.55"/>
+      </svg>
+    </div>
   </div>
 
   <!-- AWARD 1: Jose entrega el mensaje -->
@@ -309,7 +316,7 @@ let collTimer=0, flashTimer=0;
 let finLineY=-H, finActive=false;
 let frameId=null, pitMsgs=[], pitIdx=0;
 
-const TOTAL=22000, MAX_SPEED=3.2, COLL_SPD=1.6, COLL_FRAMES=55;
+const TOTAL=22000, MAX_SPEED=3.8, COLL_SPD=1.9, COLL_FRAMES=55;
 
 // ================================================================
 //  INPUT
